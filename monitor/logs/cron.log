@@ -1,0 +1,33 @@
+==========================================
+       WEBSITE MONITORING REPORT
+==========================================
+Date: Thu Dec 31 10:25:01 UTC 2026
+
+Checking website: http://localhost:9000
+[WARNING] Website is not accessible!
+Attempting to restart Nginx...
+sudo: A terminal is required to authenticate
+[ERROR] Failed to restart Nginx.
+
+Checking disk usage...
+Current disk usage: 1%
+[OK] Disk usage is normal.
+
+Checking all websites...
+
+========== WEBSITE STATUS ==========
+[UP] https://google.com | HTTP 200 | 1.433008s
+[UP] https://github.com | HTTP 200 | 0.530814s
+[DOWN] https://amazon.com | HTTP 503 | 1.704166s
+[UP] https://microsoft.com | HTTP 301 | 15.409464s
+[UP] https://openai.com | HTTP 200 | 0.828544s
+[UP] https://wikipedia.org | HTTP 200 | 4.564556s
+[UP] https://ubuntu.com | HTTP 200 | 1.405362s
+[UP] https://docker.com | HTTP 200 | 5.497566s
+[UP] https://cloudflare.com | HTTP 200 | 1.231851s
+[UP] https://python.org | HTTP 200 | 1.267858s
+
+Monitoring completed.
+Total websites checked: 10
+Logs saved at: /home/omkar/website-monitor/logs/website-status.log
+==========================================
